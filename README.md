@@ -14,7 +14,7 @@ A collaborative-filtering recommender built with a Neural Autoregressive Density
 
 ## Data
 
-`ratings.dat` is not included. Download MovieLens 1M from [GroupLens](https://grouplens.org/datasets/movielens/1m/); each line is `UserID::MovieID::Rating::Timestamp`.
+`ratings.dat` (MovieLens 1M, from [GroupLens](https://grouplens.org/datasets/movielens/1m/)) is included. Each line is `UserID::MovieID::Rating::Timestamp`.
 
 ## Setup
 
